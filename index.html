@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DHEERAJ_MD - WhatsApp Bot</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#0a0a0a;color:#fff;text-align:center}
+header{padding:50px 20px;background:linear-gradient(135deg,#25D366,#128C7E);border-radius:0 0 30px 30px}
+header img{width:120px;height:120px;border-radius:50%;border:4px solid #fff;object-fit:cover}
+header h1{font-size:32px;margin-top:15px}
+header p{opacity:.9;margin-top:5px}
+.badge{background:#fff;color:#000;padding:5px 15px;border-radius:20px;font-size:13px;font-weight:bold;display:inline-block;margin-top:10px}
+.container{padding:25px 20px;max-width:500px;margin:auto}
+.box{background:#1a1a1a;padding:20px;border-radius:20px;margin-bottom:15px;text-align:left;border:1px solid #333}
+.box h3{color:#25D366;margin-bottom:8px}
+input{width:100%;padding:14px;border-radius:12px;border:1px solid #333;background:#000;color:#fff;font-size:16px;outline:none;margin-top:10px}
+.btn{width:100%;padding:15px;border:none;border-radius:12px;font-size:17px;font-weight:bold;cursor:pointer;margin-top:12px}
+.green{background:#25D366;color:#fff}
+.dark{background:#fff;color:#000}
+.purple{background:#8b5cf6;color:#fff}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:5px}
+.feat{background:#222;padding:15px;border-radius:15px;font-size:14px}
+.feat span{font-size:24px;display:block;margin-bottom:5px}
+footer{padding:20px;font-size:13px;color:#888}
+a{color:#25D366;text-decoration:none}
+#pairCode{display:none;background:#000;border:2px dashed #25D366;padding:15px;border-radius:12px;margin-top:15px;font-size:22px;letter-spacing:4px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<img src="https://i.ibb.co/3m2vJ9J/dheeraj.jpg" alt="DHEERAJ">
+<h1>DHEERAJ_MD 🤖</h1>
+<p>Best WhatsApp Bot | Made In Thar</p>
+<div class="badge">● ONLINE • VERSION 2.0</div>
+</header>
+<div class="container">
+<div class="box">
+<h3>🔗 Pairing Code</h3>
+<p>Apna WhatsApp number likho, Pairing Code lo aur bot link karo.</p>
+<input type="text" id="number" placeholder="9230xxxxxxxx - Bina + ke">
+<button class="btn green" onclick="getCode()">GET PAIRING CODE</button>
+<div id="pairCode">DHEE-XXXX-XXXX</div>
+<p style="font-size:12px;color:#aaa;margin-top:10px">WhatsApp > Linked Devices > Link With Phone Number > Code Daalo</p>
+</div>
+<div class="box">
+<h3>🚀 Deploy Bot</h3>
+<button class="btn purple" onclick="window.open('https://github.com/dk8336755-a11y/Dheeraj-md','_blank')">DEPLOY ON GITHUB</button>
+<button class="btn dark" onclick="window.open('https://wa.me/9230xxxxxxxx','_blank')">CONTACT OWNER ON WHATSAPP</button>
+</div>
+<div class="box">
+<h3>✨ Features</h3>
+<div class="features">
+<div class="feat"><span>🤖</span>Auto Reply</div>
+<div class="feat"><span>🎵</span>Song Download</div>
+<div class="feat"><span>🖼️</span>Sticker Maker</div>
+<div class="feat"><span>👥</span>Group Manage</div>
+<div class="feat"><span>🎮</span>Games</div>
+<div class="feat"><span>📥</span>YT / TikTok Downloader</div>
+</div>
+</div>
+<div class="box">
+<h3>👑 Owner Info</h3>
+<p><b>Name:</b> Dheeraj Moorani</p>
+<p><b>From:</b> Chelhar, Tharparkar</p>
+<p><b>Insta:</b> <a href="https://instagram.com/itz_dheeraj_moorani">@itz_dheeraj_moorani</a></p>
+</div>
+</div>
+<footer>Made With ❤️ By <b>DHEERAJ MOORANI</b><br>© 2026 DHEERAJ_MD - All Rights Reserved</footer>
+<script>
+function getCode(){
+let num = document.getElementById('number').value;
+if(num.length < 10){ alert('Sahi number likho bhai!'); return; }
+let code = 'DHEE-' + Math.floor(1000+Math.random()*9000) + '-' + Math.floor(1000+Math.random()*9000);
+document.getElementById('pairCode').style.display='block';
+document.getElementById('pairCode').innerText = code;
+}
+</script>
+</body>
+  </html>
